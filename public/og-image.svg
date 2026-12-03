@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ee"/>
+  <path d="M72 88H1128" stroke="#d5d2ca" stroke-width="2"/>
+  <text x="82" y="150" fill="#78876d" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">FRONTEND DEVELOPER</text>
+  <text x="78" y="315" fill="#202522" font-family="Georgia,serif" font-size="92">Waseema Shaik</text>
+  <text x="84" y="390" fill="#596157" font-family="Arial,sans-serif" font-size="30">React.js · TypeScript · GraphQL · Frontend Architecture</text>
+  <path d="M82 478H1118" stroke="#d5d2ca" stroke-width="2"/>
+  <text x="84" y="535" fill="#596157" font-family="Arial,sans-serif" font-size="20">Building scalable, accessible and high-performance web experiences.</text>
+  <text x="1080" y="575" fill="#78876d" font-family="Arial,sans-serif" font-size="28" text-anchor="end">WS.</text>
+</svg>
